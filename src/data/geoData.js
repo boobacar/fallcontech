@@ -2250,6 +2250,15 @@ export function buildCountryHub(countrySlug) {
 // L'override est appliqué après construction ; les champs absents gardent la valeur
 // du template. Le H1 et les libellés de maillage ne sont pas modifiés.
 export const GEO_TITLE_OVERRIDES = {
+  // 30/11/2026 — « fleet gabon » : 60 imp / 0 clic sur 28 j (01→28/11), servie par cette page
+  // (54 imp, pos 8,7) ET par /services/gestion-flotte-libreville (6 imp, pos 9,3). Le titre ne
+  // contenait pas le mot tapé par le chercheur (fleet), et les deux pages se disputaient la requête.
+  // Ici la page pays porte le terme national ; la page ville garde son intention locale.
+  "/services/gestion-flotte-gabon": {
+    title: "Logiciel de gestion de flotte (fleet) au Gabon | Fallcon Tech",
+    description:
+      "Logiciel de gestion de flotte au Gabon (fleet management) : véhicules, conducteurs, missions, carburant, maintenance et suivi GPS. Devis sous 48 h.",
+  },
   // 19/10/2026 — requête « meilleur logiciel de gestion d'ecole au senegal » (39 imp, pos 9,0,
   // 0 clic sur 90 j) : le titre décrivait des fonctionnalités alors que la requête demande un choix.
   "/services/gestion-ecole-formation-senegal": {
