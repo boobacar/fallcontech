@@ -4,7 +4,7 @@ const defaultImage = "/logo.png";
 
 export const pageSeo = {
   "/": {
-    title: "Transformation numérique Sénégal : mobile app development & logiciels métier | Fallcon Tech",
+    title: "Transformation numérique Sénégal : GED & logiciels | Fallcon Tech",
     description:
       "Applications mobiles, GED, logiciels métier et plateformes sur mesure pour administrations, cliniques, ONG et entreprises au Sénégal. Étude de votre besoin.",
     priority: "1.0",
@@ -356,7 +356,7 @@ export const articleSeo = {
   "/article/prix-creation-site-web-senegal-guide-complet": ["Prix création site web Sénégal : guide complet", "Créez un site web performant au Sénégal : découvrez les coûts réels, les étapes clés et les conseils d'experts. Demandez votre devis gratuit."],
   "/article/seo-local-senegal-google-business-profile-plan-action": ["SEO local Sénégal : Google Business Profile + plan d’action", "Méthode pratique pour améliorer votre visibilité locale : GBP, contenus géolocalisés, maillage interne et suivi KPI."],
   "/article/refonte-site-vitrine-seo-dakar": ["Refonte de site web au Sénégal : SEO local et conversions", "Checklist Core Web Vitals, balises locales et contenus qui génèrent des leads à Dakar et au Sénégal."],
-  "/article/ecommerce-senegal-wave-orange": ["E-commerce au Sénégal : Wave, Orange Money, Free Money et logistique", "Stack paiement mobile, logistique locale, fiches produits SEO et automatisations WhatsApp."],
+  "/article/ecommerce-senegal-wave-orange": ["E-commerce Sénégal : Wave et Orange Money", "Paiements mobile money (Wave, Orange Money, Free), logistique à Dakar, fiches produits et automatisations WhatsApp pour lancer votre boutique en ligne au Sénégal."],
   "/article/workflows-whatsapp-crm-senegal": ["Workflows WhatsApp + CRM au Sénégal : relances et ventes", "Connecter WhatsApp Business, CRM et emails pour relances, paniers abandonnés et support client."],
   "/article/maintenance-wordpress-securite-senegal": ["Maintenance WordPress au Sénégal : sécurité, vitesse et backups", "Mises à jour sécurisées, Core Web Vitals, sauvegardes vérifiées et surveillance malware."],
   "/article/core-web-vitals-afrique": ["Core Web Vitals en Afrique : comment passer au vert", "LCP, CLS, INP sur mobile 3G/4G : optimisations performance adaptées aux marchés africains."],

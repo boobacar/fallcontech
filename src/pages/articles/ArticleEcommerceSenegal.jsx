@@ -10,9 +10,9 @@ import imgPay from "@/assets/articles/payment-gateways.svg";
 const ArticleEcommerceSenegal = () => {
   const site = import.meta.env.VITE_SITE_URL || (typeof window !== "undefined" ? window.location.origin : "");
   const path = "/article/ecommerce-senegal-wave-orange";
-  const title = "E-commerce au Sénégal : Wave, Orange Money, Free Money et logistique";
+  const title = "E-commerce Sénégal : Wave et Orange Money";
   const description =
-    "Blueprint e-commerce pour le Sénégal : passerelles de paiement mobile (Wave, Orange Money, Free), logistique locale et fiches produits SEO.";
+    "Paiements mobile money (Wave, Orange Money, Free), logistique à Dakar, fiches produits et automatisations WhatsApp pour lancer votre boutique en ligne au Sénégal.";
 
   return (
     <>

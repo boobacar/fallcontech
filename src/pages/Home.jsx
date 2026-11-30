@@ -138,7 +138,7 @@ export default function Home() {
     <>
       <SEO
         path="/"
-        title="Transformation numérique Sénégal : mobile app development & logiciels métier | Fallcon Tech"
+        title="Transformation numérique Sénégal : GED & logiciels | Fallcon Tech"
         description="Applications mobiles, GED, logiciels métier et plateformes sur mesure pour administrations, cliniques, ONG et entreprises au Sénégal. Étude de votre besoin."
         jsonLd={serviceJsonLd}
       />
