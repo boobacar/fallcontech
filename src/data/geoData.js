@@ -2310,6 +2310,27 @@ export const GEO_TITLE_OVERRIDES = {
     description:
       "Agence web à Mbour : création de site internet et e-commerce, design mobile, base SEO et boutons WhatsApp. Devis rapide à Mbour.",
   },
+  // 07/12/2026 — « fournisseur vidéosurveillance <pays> » : 81 imp / 0 clic sur 28 j (07/11→04/12),
+  // servies par ces trois pages pays (Niger 28 imp pos 10,2 / Mauritanie 29 imp pos 13,9 / Tchad
+  // 24 imp pos 14,2). Le mot tapé est « fournisseur » ; le titre ne nommait que l'équipement
+  // (caméras, badges), donc le snippet répondait « matériel » à une demande de fournisseur.
+  // La famille convertit pourtant (16 clics sur 596 imp, 2,7 %) : c'est le libellé, pas l'offre.
+  // Descriptions raccourcies sous 155 c pour ne plus être coupées avant « Devis sous 48 h ».
+  "/services/videosurveillance-controle-acces-niger": {
+    title: "Fournisseur vidéosurveillance et contrôle d'accès au Niger",
+    description:
+      "Fournisseur et installateur de vidéosurveillance au Niger : caméras IP, enregistrement local, badges et pointage, accès à distance. Devis sous 48 h.",
+  },
+  "/services/videosurveillance-controle-acces-mauritanie": {
+    title: "Fournisseur vidéosurveillance et contrôle d'accès en Mauritanie",
+    description:
+      "Fournisseur et installateur de vidéosurveillance en Mauritanie : caméras IP, enregistrement local, badges et pointage, accès à distance. Devis sous 48 h.",
+  },
+  "/services/videosurveillance-controle-acces-tchad": {
+    title: "Fournisseur vidéosurveillance et contrôle d'accès au Tchad",
+    description:
+      "Fournisseur et installateur de vidéosurveillance au Tchad : caméras IP, enregistrement local, badges et pointage, accès à distance. Devis sous 48 h.",
+  },
 };
 
 // Pages volontairement NON générées (ni sitemap ni pré-rendu) : doublons ville/pays qui
