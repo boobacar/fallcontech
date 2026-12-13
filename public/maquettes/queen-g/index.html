@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Maquette — Groupe multisectoriel · Kinshasa</title>
+<style>
+  @font-face{font-family:'PSerif';src:url('fonts/IBMPlexSerif-Regular.ttf');font-weight:400}
+  @font-face{font-family:'PSerif';src:url('fonts/IBMPlexSerif-SemiBold.ttf');font-weight:600}
+  @font-face{font-family:'PSans';src:url('fonts/IBMPlexSans-Regular.ttf');font-weight:400}
+  @font-face{font-family:'PSans';src:url('fonts/IBMPlexSans-SemiBold.ttf');font-weight:600}
+  @font-face{font-family:'PMono';src:url('fonts/IBMPlexMono-Regular.ttf');font-weight:400}
+
+  :root{
+    --forest:#0A1F44; --forest2:#081833;
+    --clay:#A8843C; --brass:#D4AF37;
+    --sand:#FBF8F1; --sand2:#F4EFE3;
+    --ink:#1C2430; --muted:#6E7683; --rule:#DFD6C4;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--sand);color:var(--ink);font-family:'PSans',Arial,sans-serif;
+       font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased;
+       background-image:radial-gradient(circle at 12% 8%, rgba(168,73,42,.06), transparent 42%),
+                        radial-gradient(circle at 88% 62%, rgba(15,33,27,.05), transparent 38%)}
+  .wrap{max-width:1220px;margin:0 auto;padding:0 44px}
+  h1,h2,h3{font-family:'PSerif',Georgia,serif;font-weight:600;line-height:1.08;
+           letter-spacing:-.02em;color:var(--forest)}
+  a{color:inherit;text-decoration:none}
+  .kicker{font-family:'PMono',monospace;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--clay)}
+
+  .mock{background:var(--forest);color:#D9D2C0;font-family:'PMono',monospace;
+        font-size:10.5px;letter-spacing:.16em;text-align:center;padding:7px 18px}
+  .mock b{color:var(--brass);font-weight:400}
+
+  header{border-bottom:1px solid var(--rule);background:rgba(241,234,218,.92);
+         backdrop-filter:blur(8px);position:sticky;top:0;z-index:60}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:86px;gap:30px}
+  .brand{display:flex;align-items:baseline;gap:12px}
+  .brand .wm{font-family:'PSerif',serif;font-size:20px;font-weight:600;color:var(--forest)}
+  .brand .sub{font-family:'PMono',monospace;font-size:9.5px;letter-spacing:.24em;color:var(--muted);text-transform:uppercase}
+  nav ul{display:flex;gap:30px;list-style:none;font-size:13.5px}
+  nav a{color:#33403A;padding-bottom:4px;border-bottom:1px solid transparent}
+  nav a:hover,nav a.on{border-color:var(--clay);color:var(--forest)}
+  .lang{display:flex;gap:8px;font-family:'PMono',monospace;font-size:11.5px;letter-spacing:.12em;align-items:center}
+  .lang b{color:var(--sand);background:var(--forest);padding:3px 8px}
+  .lang s{text-decoration:none;color:#A79E8B}
+
+  .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--rule)}
+  .hero .wrap{position:relative;z-index:3;padding-top:86px;padding-bottom:96px;display:grid;
+               grid-template-columns:1.4fr .6fr;gap:30px;align-items:end}
+  .hero h1{font-size:clamp(42px,5.4vw,76px);line-height:1.02;max-width:820px}
+  .hero h1 i{font-style:italic;color:var(--clay)}
+  .hero .lead{margin-top:26px;font-size:18.5px;max-width:520px;color:#3B4740}
+  .hero .cta{display:flex;gap:12px;margin-top:44px;align-items:center}
+  .btn{display:inline-block;padding:16px 30px;font-size:14px;letter-spacing:.04em;
+       background:var(--forest);color:var(--sand);border:1px solid var(--forest);transition:.2s}
+  .btn:hover{background:var(--clay);border-color:var(--clay)}
+  .btn.line{background:none;color:var(--forest);border-color:transparent;padding-left:22px;border-bottom:1px solid var(--clay);padding-bottom:14px}
+  .btn.line:hover{border-color:var(--forest);background:none;color:var(--forest)}
+  .coord{writing-mode:vertical-rl;font-family:'PMono',monospace;font-size:10px;
+         letter-spacing:.3em;color:var(--muted);justify-self:end;align-self:start;padding-top:6px}
+
+  .river{position:absolute;inset:0;z-index:1;opacity:.9;pointer-events:none}
+  .river svg{position:absolute;right:-30px;top:-50px;height:120%;width:auto}
+
+  .ticker{background:var(--forest);color:#E4E7F0;overflow:hidden;border-bottom:1px solid #20304F}
+  .ticker .row{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;padding:15px 0;white-space:nowrap;
+               font-family:'PMono',monospace;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase}
+  .ticker b{display:none}
+
+  section{padding:112px 0}
+  .head{display:grid;grid-template-columns:140px 1fr;gap:36px;margin-bottom:64px;align-items:start}
+  .head .no{font-family:'PSerif',serif;font-size:44px;color:var(--clay);line-height:1;
+            letter-spacing:-.04em;font-style:italic}
+  .head h2{font-size:clamp(30px,3.5vw,46px);max-width:880px}
+  .head p.sub{margin-top:16px;color:var(--muted);font-size:16px;max-width:620px}
+
+  .editorial{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+  .editorial .col p{margin-bottom:16px;color:#33403A}
+  .editorial .big{font-family:'PSerif',serif;font-size:24px;line-height:1.42;color:var(--forest);margin-bottom:22px}
+  .pull{border-left:2px solid var(--clay);padding-left:26px;font-family:'PSerif',serif;
+        font-size:20px;line-height:1.45;color:var(--forest);font-style:italic}
+  .pull span{display:block;margin-top:16px;font-family:'PMono',monospace;font-style:normal;
+             font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+  .facts{border-top:1px solid var(--rule);margin-top:34px;padding-top:20px;display:grid;
+         grid-template-columns:repeat(3,1fr);gap:18px}
+  .facts b{display:block;font-family:'PSerif',serif;font-size:26px;color:var(--clay);line-height:1}
+  .facts span{font-size:12.5px;color:var(--muted)}
+
+  .flow{background:var(--forest);color:#EFEFF4}
+  .flow .head h2{color:var(--sand)}
+  .flow .head .no{color:var(--brass)}
+  .flow .head p.sub{color:#A9B2C8}
+  .stations{position:relative;margin-left:56px}
+  .stations::before{content:"";position:absolute;left:-30px;top:6px;bottom:26px;width:1px;
+                     background:linear-gradient(180deg,var(--brass),#3A4A68 55%,transparent)}
+  .station{position:relative;display:grid;grid-template-columns:64px 1fr 260px;gap:28px;
+           padding:26px 0;border-bottom:1px solid rgba(231,225,210,.12)}
+  .station:last-child{border-bottom:none}
+  .station::before{content:"";position:absolute;left:-35px;top:38px;width:11px;height:11px;
+                   border:1.5px solid var(--brass);background:var(--forest);border-radius:50%}
+  .station .n{font-family:'PMono',monospace;font-size:10.5px;letter-spacing:.2em;color:var(--brass);padding-top:6px}
+  .station h3{color:var(--sand);font-size:25px}
+  .station .tags{margin-top:9px;display:flex;gap:8px;flex-wrap:wrap}
+  .station .tags span{font-family:'PMono',monospace;font-size:9.5px;letter-spacing:.12em;
+                       text-transform:uppercase;color:#D3DAE8;border:1px solid #46567A;padding:4px 9px}
+  .station .desc{font-size:14.5px;color:#B9C0D4;align-self:center}
+
+  .anch{background:var(--sand2);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+  .anch .editorial{grid-template-columns:1.1fr .9fr}
+  .mapbox{border:1px solid var(--rule);background:#EDE5D3;padding:26px}
+  .mapbox .pin{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px dashed var(--rule)}
+  .mapbox .pin:last-child{border:none}
+  .mapbox b{font-family:'PSerif',serif;font-size:17px;color:var(--forest)}
+  .mapbox span{font-family:'PMono',monospace;font-size:10px;letter-spacing:.14em;color:var(--muted);
+                text-transform:uppercase;align-self:center}
+
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--rule)}
+  .step{padding:30px 26px 34px 0;border-right:1px solid var(--rule)}
+  .step:last-child{border-right:none;padding-right:0}
+  .step .n{font-family:'PSerif',serif;font-style:italic;font-size:34px;color:var(--clay);line-height:1}
+  .step h3{font-size:20px;margin:14px 0 10px}
+  .step p{font-size:14.5px;color:#4A554D;padding-right:10px}
+
+  .contact{background:var(--forest2);color:#EFEFF4}
+  .contact .head h2{color:var(--sand)}
+  .contact .head .no{color:var(--brass)}
+  .cwrap{display:grid;grid-template-columns:1fr 1fr;gap:80px}
+  form{display:grid;gap:22px}
+  .f label{display:block;font-family:'PMono',monospace;font-size:9.5px;letter-spacing:.22em;
+            text-transform:uppercase;color:#96A0B8;margin-bottom:7px}
+  .f input,.f textarea{width:100%;background:none;border:none;border-bottom:1px solid #3A4A6A;
+                        color:#F1EADA;font-family:'PSans',sans-serif;font-size:15.5px;padding:9px 0;outline:none}
+  .f input::placeholder,.f textarea::placeholder{color:#7E9186}
+  .f input:focus,.f textarea:focus{border-color:var(--brass)}
+  .f textarea{height:70px;resize:none}
+  .send{margin-top:6px;justify-self:start;background:var(--brass);color:#20160A;border-color:var(--brass)}
+  .infos .row{padding:16px 0;border-bottom:1px solid #2E3E5C}
+  .infos .k{font-family:'PMono',monospace;font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;
+             color:#96A0B8;margin-bottom:4px}
+  .infos .v{font-size:16px;color:#F1EADA}
+  .wa{display:inline-block;margin-top:24px;border:1px solid var(--brass);color:var(--brass);
+      padding:13px 22px;font-family:'PMono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+
+  footer{background:var(--forest);color:#96A0B8;padding:40px 0;font-size:13px}
+  .fg{display:flex;justify-content:space-between;gap:36px;flex-wrap:wrap;align-items:center}
+  .fg a{margin-right:22px}
+  .fg a:hover{color:var(--sand)}
+
+  @media (max-width:920px){
+    .wrap{padding:0 22px}
+    .hero .wrap{grid-template-columns:1fr;padding-top:56px;padding-bottom:64px}
+    .coord{display:none}
+    nav ul,.lang{display:none}
+    .head,.editorial,.cwrap,.steps{grid-template-columns:1fr}
+    .station{grid-template-columns:1fr;gap:8px}
+    .stations{margin-left:22px}
+    .step{border-right:none;border-bottom:1px solid var(--rule);padding:22px 0}
+  }
+  @media print{
+    @page{size:A4;margin:0}
+    *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    header{position:static}
+    .mock{display:none}
+    .wrap{padding:0 44px;max-width:100%}
+    section{padding:50px 0}
+    .hero .wrap{padding-top:50px;padding-bottom:56px}
+    .hero h1{font-size:38px}
+    .head{margin-bottom:32px}
+    .head h2{font-size:26px}
+    .head .no{font-size:32px}
+    .editorial{gap:38px}
+    .editorial .big{font-size:19px}
+    .station{padding:15px 0}
+    .station h3{font-size:19px}
+    .step{padding:16px 16px 18px 0}
+    .step p{font-size:13px}
+    .station,.step,.mapbox,form{break-inside:avoid}
+    .flow,.contact{break-before:page}
+    footer{padding:22px 0}
+  }
+</style>
+</head>
+<body>
+
+<div class="mock">MAQUETTE <b>·</b> QUEEN G INVEST <b>·</b> palette et signature intégrées — contenus et visuels à finaliser</div>
+
+<header>
+  <div class="wrap nav">
+    <div class="brand">
+      <div class="wm">QUEEN <span style="color:#D4AF37">G</span> INVEST</div>
+      <div class="sub">Vision · Growth · Excellence</div>
+    </div>
+    <nav>
+      <ul>
+        <li><a class="on" href="#groupe">Le Groupe</a></li>
+        <li><a href="#secteurs">Secteurs</a></li>
+        <li><a href="#ancrage">Ancrage</a></li>
+        <li><a href="#approche">Approche</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="lang"><b>FR</b><s>EN</s></div>
+  </div>
+</header>
+
+<section class="hero" style="padding:0">
+  <div class="river">
+    <svg viewBox="0 0 620 900" fill="none">
+      <path d="M470 0 C 520 90, 430 150, 470 230 C 510 310, 400 360, 430 450
+               C 458 535, 350 580, 372 668 C 392 748, 300 790, 316 900"
+            stroke="#A8492A" stroke-width="1.4" opacity=".55"/>
+      <path d="M505 0 C 555 90, 465 150, 505 230 C 545 310, 435 360, 465 450
+               C 493 535, 385 580, 407 668 C 427 748, 335 790, 351 900"
+            stroke="#C08A3E" stroke-width="1" opacity=".38"/>
+      <circle cx="470" cy="230" r="3.5" fill="#A8492A"/>
+      <circle cx="430" cy="450" r="3.5" fill="#A8492A"/>
+      <circle cx="372" cy="668" r="3.5" fill="#A8492A"/>
+    </svg>
+  </div>
+  <div class="wrap">
+    <div>
+      <div class="kicker">République démocratique du Congo — depuis Kinshasa</div>
+      <h1>Le fleuve trace la route.<br><i>Nous y jetons des ponts.</i></h1>
+      <p class="lead">Neuf métiers, cinq pôles, une même géographie : celle d’un pays-continent
+        où le commerce, la terre, l’énergie et le conseil se répondent.</p>
+      <div class="cta">
+        <a class="btn" href="#groupe">Découvrir le groupe</a>
+        <a class="btn line" href="#contact">Nous écrire</a>
+      </div>
+    </div>
+    <div class="coord">4°19′ S — 15°18′ E · KINSHASA</div>
+  </div>
+</section>
+
+<div class="ticker">
+  <div class="wrap"><div class="row">
+    <span>09 secteurs</span><span>05 pôles</span><span>Kinshasa</span><span>Afrique centrale</span><span>International</span>
+  </div></div>
+</div>
+
+<section id="groupe">
+  <div class="wrap">
+    <div class="head">
+      <div class="no">01</div>
+      <div>
+        <h2>Un groupe se construit comme un bassin&nbsp;: par affluents.</h2>
+        <p class="sub">Chaque activité apporte sa propre dynamique. Réunies, elles forment un ensemble
+           plus solide que la somme de ses parties.</p>
+      </div>
+    </div>
+    <div class="editorial">
+      <div class="col">
+        <p class="big">Nous réunissons des métiers complémentaires sous une même exigence :
+          rigueur d’exécution, connaissance du terrain, horizon de long terme.</p>
+        <p>Le groupe est né d’une lecture simple du marché congolais : les opportunités les plus
+          durables ne sont pas isolées. Elles se tiennent — un réseau de distribution a besoin
+          de logistique, une production agricole a besoin de transformation, un projet immobilier
+          a besoin de financement et de conseil.</p>
+        <p>C’est cette chaîne que nous construisons, pôle par pôle, avec des équipes identifiées
+          et des partenaires choisis.</p>
+      </div>
+      <div class="col">
+        <div class="pull">« Un groupe ne vaut que par ce qu’il rend possible autour de lui. »
+          <span>Direction générale</span></div>
+        <div class="facts">
+          <div><b>09</b><span>domaines d’activité</span></div>
+          <div><b>05</b><span>pôles opérationnels</span></div>
+          <div><b>01</b><span>ancrage : Kinshasa</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="secteurs" class="flow">
+  <div class="wrap">
+    <div class="head">
+      <div class="no">02</div>
+      <div>
+        <h2>Neuf affluents, cinq confluences.</h2>
+        <p class="sub">De l’amont à l’aval : le commerce alimente la distribution, la terre nourrit
+           l’industrie, l’énergie met tout en mouvement.</p>
+      </div>
+    </div>
+    <div class="stations">
+      <div class="station">
+        <div class="n">PÔLE 01</div>
+        <div><h3>Commerce &amp; Distribution</h3>
+          <div class="tags"><span>Commerce général</span><span>Distribution</span><span>Réseaux de revente</span></div></div>
+        <div class="desc">Approvisionner les marchés urbains et structurer des réseaux de revente fiables.</div>
+      </div>
+      <div class="station">
+        <div class="n">PÔLE 02</div>
+        <div><h3>Agriculture &amp; Agroalimentaire</h3>
+          <div class="tags"><span>Production</span><span>Transformation</span><span>Chaîne d’approvisionnement</span></div></div>
+        <div class="desc">Valoriser les terres et sécuriser la chaîne, du champ au point de vente.</div>
+      </div>
+      <div class="station">
+        <div class="n">PÔLE 03</div>
+        <div><h3>Immobilier, Tourisme &amp; Hôtellerie</h3>
+          <div class="tags"><span>Promotion</span><span>Hôtellerie</span><span>Tourisme d’affaires</span></div></div>
+        <div class="desc">Construire et exploiter des lieux qui accueillent une ville en croissance.</div>
+      </div>
+      <div class="station">
+        <div class="n">PÔLE 04</div>
+        <div><h3>Transport, Industrie &amp; Énergie</h3>
+          <div class="tags"><span>Logistique</span><span>Production</span><span>Énergie</span></div></div>
+        <div class="desc">Relier les territoires, produire localement, fournir l’énergie nécessaire.</div>
+      </div>
+      <div class="station">
+        <div class="n">PÔLE 05</div>
+        <div><h3>Conseil, Investissement &amp; Marketing</h3>
+          <div class="tags"><span>Conseil</span><span>Investissement</span><span>Communication</span></div></div>
+        <div class="desc">Structurer les projets, mobiliser les capitaux, faire connaître les marques.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ancrage" class="anch">
+  <div class="wrap">
+    <div class="head">
+      <div class="no">03</div>
+      <div><h2>Kinshasa n’est pas un point de départ. C’est un point d’appui.</h2></div>
+    </div>
+    <div class="editorial">
+      <div class="col">
+        <p>Le fleuve Congo structure la région : il porte les marchandises, relie les provinces,
+          et fait de Kinshasa une porte d’entrée vers un marché de plus de cent millions d’habitants.</p>
+        <p>Notre implantation locale nous donne accès au foncier, aux circuits de distribution,
+          à la logistique et aux compétences. Nos partenaires internationaux y trouvent un
+          interlocuteur qui connaît le terrain et parle leur langage.</p>
+        <p>C’est de cette double culture — locale par l’exécution, internationale par les standards —
+          que naissent nos projets.</p>
+      </div>
+      <div class="mapbox">
+        <div class="pin"><b>Kinshasa, RDC</b><span>Siège · opérations</span></div>
+        <div class="pin"><b>Afrique centrale</b><span>Marchés cibles</span></div>
+        <div class="pin"><b>Europe &amp; international</b><span>Partenaires · capitaux</span></div>
+        <div class="pin"><b>4°19′ S — 15°18′ E</b><span>Coordonnées</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="approche">
+  <div class="wrap">
+    <div class="head">
+      <div class="no">04</div>
+      <div><h2>Quatre temps, jamais raccourcis.</h2>
+        <p class="sub">La même méthode pour un entrepôt, une exploitation agricole ou une prise
+           de participation.</p></div>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="n">I</div><h3>Écoute</h3>
+        <p>Le marché, les contraintes réelles, les acteurs en place. Avant d’engager un franc.</p></div>
+      <div class="step"><div class="n">II</div><h3>Structuration</h3>
+        <p>Modèle économique, responsabilités, indicateurs. Ce qui n’est pas mesurable n’est pas pilotable.</p></div>
+      <div class="step"><div class="n">III</div><h3>Déploiement</h3>
+        <p>Des équipes nommées, un calendrier tenu, un suivi rapproché des opérations.</p></div>
+      <div class="step"><div class="n">IV</div><h3>Consolidation</h3>
+        <p>Mesurer, ajuster, rendre compte. La confiance se construit sur des chiffres.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="head">
+      <div class="no">05</div>
+      <div><h2>Écrivons la suite.</h2>
+        <p class="sub" style="color:#A9B2C8">Investisseurs, partenaires, clients : nous répondons
+           sous 48 heures ouvrées.</p></div>
+    </div>
+    <div class="cwrap">
+      <form>
+        <div class="f"><label>Nom et prénom</label><input type="text" placeholder="Votre nom"></div>
+        <div class="f"><label>Adresse e-mail</label><input type="email" placeholder="vous@exemple.com"></div>
+        <div class="f"><label>Message</label><textarea placeholder="Votre demande"></textarea></div>
+        <a class="btn send" href="#">Envoyer le message</a>
+      </form>
+      <div class="infos">
+        <div class="row"><div class="k">Siège</div><div class="v">Kinshasa, République démocratique du Congo</div></div>
+        <div class="row"><div class="k">Écrire</div><div class="v">contact@[domaine à confirmer]</div></div>
+        <div class="row"><div class="k">Téléphone</div><div class="v">+243 [numéro à confirmer]</div></div>
+        <a class="wa" href="#">WhatsApp — réponse rapide</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap fg">
+    <div><b style="font-family:'PSerif',serif;color:var(--sand);font-weight:600">QUEEN G INVEST</b>
+      <span style="display:block;font-size:11.5px;color:#7E89A3">Kinshasa · RDC — maquette de présentation</span></div>
+    <div><a href="#groupe">Le Groupe</a><a href="#secteurs">Secteurs</a><a href="#ancrage">Ancrage</a>
+      <a href="#contact">Contact</a><a href="#">Mentions légales</a></div>
+    <div>© 2026</div>
+  </div>
+</footer>
+
+</body>
+</html>
