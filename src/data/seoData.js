@@ -199,7 +199,7 @@ export const pageSeo = {
     changefreq: "weekly",
   },
   "/services/audit-seo-professionnel-senegal": {
-    title: "Audit SEO professionnel Sénégal : diagnostic & plan d'actions | Fallcon Tech",
+    title: "Audit SEO professionnel Sénégal : diagnostic | Fallcon Tech",
     description:
       "Audit SEO et technique au Sénégal : analyse de votre site, priorités classées par impact et plan d'actions pour gagner des contacts qualifiés.",
     priority: "0.90",
@@ -327,9 +327,9 @@ export const articleSeo = {
   "/article/referencement-google-senegal-plan-90-jours": ["Référencement Google Sénégal : plan SEO 90 jours", "Plan SEO sur 90 jours pour améliorer le référencement Google au Sénégal : audit, pages de services, contenus ciblés, liens entre vos pages et suivi des résultats."],
   "/article/digitalisation-courriers-services-senegal": ["Digitalisation des courriers au Sénégal : réussir sa transition digitale", "Registre numérique, workflow, GED, archivage et traçabilité : comment digitaliser les courriers entrants et sortants de votre service."],
   "/article/logiciel-gestion-courrier-administration-senegal": ["Logiciel de gestion de courrier au Sénégal : fonctionnalités et budget", "Checklist pour choisir ou développer une application de gestion de courrier adaptée aux administrations, services et PME sénégalaises."],
-  "/article/creer-site-web-professionnel-dakar": ["Créer un site web professionnel à Dakar : guide complet 2026", "Types de sites, coûts réels, technologies, délais et critères pour choisir le bon prestataire web au Sénégal."],
+  "/article/creer-site-web-professionnel-dakar": ["Création site web Dakar : guide complet 2026", "Création d'un site web professionnel à Dakar : types de sites, coûts réels, délais, technologies et critères pour choisir le bon prestataire au Sénégal."],
   "/article/developpement-application-mobile-dakar": ["Développement application mobile à Dakar", "Développer une application mobile à Dakar : étapes, technologies, délais, coûts et critères pour choisir votre prestataire au Sénégal."],
-  "/article/creer-boutique-en-ligne-senegal": ["Créer une boutique en ligne au Sénégal : guide complet 2026", "Lancer votre e-commerce avec Wave et Orange Money : technologies, coûts, livraison locale et SEO e-commerce."],
+  "/article/creer-boutique-en-ligne-senegal": ["Créer une boutique en ligne au Sénégal", "Créer une boutique en ligne au Sénégal : Wave et Orange Money, coûts, technologies, livraison locale et erreurs à éviter pour vendre à Dakar."],
   "/article/developpeur-freelance-dakar-embaucher": ["Embaucher un développeur freelance à Dakar : guide 2026", "Tarifs réels, compétences à vérifier, contrat, signaux d’alarme et comparatif freelance vs agence à Dakar."],
   "/article/application-gestion-sur-mesure-senegal": ["Application de gestion sur mesure au Sénégal : pourquoi et comment", "CRM, stocks, facturation, RH : comment digitaliser votre PME sénégalaise avec une application adaptée à vos processus."],
   "/article/refonte-site-web-dakar-seo-2026": ["Refonte site web à Dakar : plan SEO + conversion en 2026", "Méthode terrain pour transformer un site lent en machine à leads avec SEO local, UX mobile et CTA orientés business."],

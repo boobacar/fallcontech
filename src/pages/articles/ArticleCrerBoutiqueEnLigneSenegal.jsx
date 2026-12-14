@@ -10,8 +10,9 @@ import imgEcommerce from "@/assets/articles/pos_system_shop_senegal.webp";
 const ArticleCrerBoutiqueEnLigneSenegal = () => {
   const path = "/article/creer-boutique-en-ligne-senegal";
   const title = "Créer une boutique en ligne au Sénégal : guide complet 2026";
+  const seoTitle = "Créer une boutique en ligne au Sénégal";
   const description =
-    "Comment créer une boutique en ligne au Sénégal avec Wave, Orange Money et livraison locale : technologies, coûts, étapes clés et erreurs à éviter pour vendre en ligne à Dakar et partout au Sénégal.";
+    "Créer une boutique en ligne au Sénégal : Wave et Orange Money, coûts, technologies, livraison locale et erreurs à éviter pour vendre à Dakar.";
 
   const faq = [
     {
@@ -38,7 +39,7 @@ const ArticleCrerBoutiqueEnLigneSenegal = () => {
     <>
       <SEO
         path={path}
-        title={`${title} | Fallcon Tech`}
+        title={`${seoTitle} | Fallcon Tech`}
         description={description}
         image={imgEcommerce}
         type="article"
@@ -155,6 +156,8 @@ const ArticleCrerBoutiqueEnLigneSenegal = () => {
           <p>Lire notre guide complet : <Link to="/article/seo-ecommerce-senegal-guide-2026">SEO e-commerce au Sénégal 2026</Link>.</p>
 
           <p>Au-delà du site vitrine, une boutique qui grossit a besoin d'un back-office fiable : stock, caisse, facturation et expéditions reliés aux paiements. Notre page <Link to="/solutions/applications-metier">applications métier sur mesure</Link> présente cette approche.</p>
+
+          <p>Vous préférez déléguer ? Voir notre service de <Link to="/services/boutique-en-ligne-senegal">création de boutique en ligne au Sénégal</Link> : catalogue, paiement mobile, livraison et formation.</p>
 
           <h2>FAQ — Boutique en ligne Sénégal</h2>
           {faq.map((f, i) => (

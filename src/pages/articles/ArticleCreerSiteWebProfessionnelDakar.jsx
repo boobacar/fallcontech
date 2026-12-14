@@ -10,8 +10,9 @@ import imgWeb from "@/assets/articles/online-reservation-system.webp";
 const ArticleCreerSiteWebProfessionnelDakar = () => {
   const path = "/article/creer-site-web-professionnel-dakar";
   const title = "Créer un site web professionnel à Dakar : le guide complet 2026";
+  const seoTitle = "Création site web Dakar : guide complet 2026";
   const description =
-    "Guide étape par étape pour créer un site web professionnel à Dakar : types de sites, coûts réels, technologies, délais, SEO et comment choisir le bon prestataire au Sénégal.";
+    "Création d'un site web professionnel à Dakar : types de sites, coûts réels, délais, technologies et critères pour choisir le bon prestataire au Sénégal.";
 
   const faq = [
     {
@@ -42,7 +43,7 @@ const ArticleCreerSiteWebProfessionnelDakar = () => {
     <>
       <SEO
         path={path}
-        title={`${title} | Fallcon Tech`}
+        title={`${seoTitle} | Fallcon Tech`}
         description={description}
         image={imgWeb}
         type="article"

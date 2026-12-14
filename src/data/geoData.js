@@ -2250,6 +2250,14 @@ export function buildCountryHub(countrySlug) {
 // L'override est appliqué après construction ; les champs absents gardent la valeur
 // du template. Le H1 et les libellés de maillage ne sont pas modifiés.
 export const GEO_TITLE_OVERRIDES = {
+  // 14/12/2026 — « agence referencement abidjan » (14 imp, pos 8), « agence seo abidjan »
+  // (12 imp, pos 19), « tarif référencement naturel abidjan » (8 imp, pos 8) : 52 imp / 0 clic
+  // sur 28 j (15/11→12/12), le titre template ne contenait pas le mot « agence » tapé.
+  "/services/seo-referencement-abidjan": {
+    title: "Agence SEO Abidjan : référencement sur Google | Fallcon Tech",
+    description:
+      "Agence SEO à Abidjan : audit, référencement naturel sur Google, optimisation des pages, contenus et suivi des positions. Devis rapide à Abidjan.",
+  },
   // 30/11/2026 — « fleet gabon » : 60 imp / 0 clic sur 28 j (01→28/11), servie par cette page
   // (54 imp, pos 8,7) ET par /services/gestion-flotte-libreville (6 imp, pos 9,3). Le titre ne
   // contenait pas le mot tapé par le chercheur (fleet), et les deux pages se disputaient la requête.

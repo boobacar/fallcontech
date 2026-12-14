@@ -85,7 +85,7 @@ const pages = {
     path: "/services/audit-seo-professionnel-senegal",
     icon: FileSearch,
     eyebrow: "Audit SEO professionnel Sénégal",
-    seoTitle: "Audit SEO professionnel Sénégal : diagnostic & plan d'actions | Fallcon Tech",
+    seoTitle: "Audit SEO professionnel Sénégal : diagnostic | Fallcon Tech",
     seoDescription:
       "Audit SEO et technique au Sénégal : analyse de votre site, priorités classées par impact et plan d'actions pour gagner des contacts qualifiés.",
     title: "Audit SEO professionnel au Sénégal pour gagner plus de clics",
