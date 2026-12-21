@@ -560,8 +560,12 @@ export const GEO_COMPETENCES = [
     // terme tapé. Titre aligné sur la requête, H1 inchangé.
     // {place} = « en Mauritanie » (page pays) ou « à Abidjan » (page ville).
     seoTitle: "Infrastructure informatique et cybersécurité {place}",
+    // Boucle GSC 21/12/2026 : la description ne contenait pas le terme réellement tapé
+    // (« infrastructure informatique <pays> », pos 5,2 Niger / 5,4 Gabon / position 3,2 Mauritanie)
+    // alors que 11 pages pays cumulent ~1 000 impressions et 0 clic sur 28 j (21/11→18/12).
+    // La description commence désormais par la requête, pour que Google la mette en gras.
     seoDescription:
-      "Audit, serveurs, réseau et cybersécurité {place} : supervision, sauvegardes et continuité d'activité. Devis sous 48 h, {intervention}.",
+      "Infrastructure informatique {place} : audit, serveurs, réseau, cybersécurité et sauvegardes. Devis sous 48 h, {intervention}.",
     lead:
       "Nous sécurisons l'infrastructure informatique des organisations de {capital} et du {country} : sauvegardes, supervision et continuité.",
     quickAnswer:
@@ -2280,7 +2284,7 @@ export const GEO_TITLE_OVERRIDES = {
   "/services/infrastructure-cybersecurite-mauritanie": {
     title: "Infrastructure informatique et cybersécurité en Mauritanie",
     description:
-      "Audit, serveurs, réseau et cybersécurité en Mauritanie : supervision, sauvegardes et continuité d'activité. Devis sous 48 h, intervention à Nouakchott.",
+      "Infrastructure informatique en Mauritanie : audit, serveurs, réseau, cybersécurité et sauvegardes. Devis sous 48 h, intervention à Nouakchott.",
   },
   // 28/10/2026 — même diagnostic que la Mauritanie sur trois autres pages pays : le titre
   // « Sécurité informatique au X » ne contient pas le terme réellement tapé. Mesures 28 j
@@ -2291,17 +2295,17 @@ export const GEO_TITLE_OVERRIDES = {
   "/services/infrastructure-cybersecurite-cameroun": {
     title: "Infrastructure informatique et cybersécurité au Cameroun",
     description:
-      "Audit, serveurs, réseau et cybersécurité au Cameroun : supervision, sauvegardes et continuité d'activité. Devis sous 48 h, intervention à Yaoundé.",
+      "Infrastructure informatique au Cameroun : audit, serveurs, réseau, cybersécurité et sauvegardes. Devis sous 48 h, intervention à Yaoundé.",
   },
   "/services/infrastructure-cybersecurite-tchad": {
     title: "Infrastructure informatique et cybersécurité au Tchad",
     description:
-      "Audit, serveurs, réseau et cybersécurité au Tchad : supervision, sauvegardes et continuité d'activité. Devis sous 48 h, intervention à N'Djaména.",
+      "Infrastructure informatique au Tchad : audit, serveurs, réseau, cybersécurité et sauvegardes. Devis sous 48 h, intervention à N'Djaména.",
   },
   "/services/infrastructure-cybersecurite-guinee": {
     title: "Infrastructure informatique et cybersécurité en Guinée",
     description:
-      "Audit, serveurs, réseau et cybersécurité en Guinée : supervision, sauvegardes et continuité d'activité. Devis sous 48 h, intervention à Conakry.",
+      "Infrastructure informatique en Guinée : audit, serveurs, réseau, cybersécurité et sauvegardes. Devis sous 48 h, intervention à Conakry.",
   },
   // 23/11/2026 — « partie fne mauritanie » : 25 imp, pos 6,7, 0 clic sur 28 j (23/10→20/11), soit
   // 25 des 30 imp de la page. Le titre ne nommait que la ville (Nouakchott) alors que la requête
