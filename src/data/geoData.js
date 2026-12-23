@@ -2254,6 +2254,30 @@ export function buildCountryHub(countrySlug) {
 // L'override est appliqué après construction ; les champs absents gardent la valeur
 // du template. Le H1 et les libellés de maillage ne sont pas modifiés.
 export const GEO_TITLE_OVERRIDES = {
+  // 21/12/2026 — « materiel reseau gambie » : 31 imp, pos 2,0, 0 clic sur 28 j (22/11→19/12),
+  // 2 imp la période précédente. Titre servi à 67 c (sans marque, tronqué) et sans le mot
+  // « matériel » tapé. Description alignée sur le matériel + l'installation.
+  "/services/reseau-cablage-informatique-gambie": {
+    title: "Matériel réseau et câblage en Gambie | Fallcon Tech",
+    description:
+      "Matériel réseau et câblage informatique en Gambie : baie de brassage, switchs, points d'accès Wi-Fi, séparation des flux et supervision. Devis sous 48 h.",
+  },
+  // 21/12/2026 — « site web nouakchott » : 38 imp, pos 4,4, 0 clic (page 42 imp, pos 4,3 ;
+  // 6 imp la période précédente). Description à 160 c coupée ; le titre ne disait pas le
+  // délai de devis que l'on tient ailleurs sur le site.
+  "/services/creation-site-web-nouakchott": {
+    title: "Création de site web à Nouakchott : devis sous 48 h | Fallcon Tech",
+    description:
+      "Site web professionnel à Nouakchott : vitrine, catalogue ou plateforme, design mobile, base SEO et boutons WhatsApp. Devis sous 48 h.",
+  },
+  // 21/12/2026 — « gec guinee » : 13 imp, pos 8,4 ; page 62 imp / 0 clic à pos 7,5 quand la
+  // famille GEC convertit (30 clics / 626 imp, 4,8 %, Bénin 8,8 %). Même gabarit que le
+  // Bénin, mais le titre plaçait « (gestion électronique du courrier) » avant le pays tapé.
+  "/services/gec-courrier-guinee": {
+    title: "GEC Guinée : gestion électronique du courrier | Fallcon Tech",
+    description:
+      "GEC Guinée : registre numérique du courrier, circuit de validation, alertes de délais et archivage. Devis rapide à Conakry.",
+  },
   // 14/12/2026 — « agence referencement abidjan » (14 imp, pos 8), « agence seo abidjan »
   // (12 imp, pos 19), « tarif référencement naturel abidjan » (8 imp, pos 8) : 52 imp / 0 clic
   // sur 28 j (15/11→12/12), le titre template ne contenait pas le mot « agence » tapé.

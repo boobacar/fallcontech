@@ -8,13 +8,14 @@ import { ArrowLeft } from "lucide-react";
 const ArticlePrixApplicationMobileSenegal = () => {
   const path = "/article/prix-application-mobile-senegal";
   const title = "Prix d'une application mobile au Sénégal : ce que coûte réellement un projet";
-  const description = "Prix d'une application mobile au Sénégal : ce qui détermine le prix, paliers de coûts, approche MVP, coûts récurrents et erreurs à éviter avant de lancer le projet.";
+  const seoTitle = "Prix d'une application mobile au Sénégal";
+  const description = "Prix d'une application mobile au Sénégal : ce qui détermine le coût, paliers de prix, Android et iOS, approche MVP et coûts récurrents.";
 
   return (
     <>
       <SEO
         path={path}
-        title={`${title} | Fallcon Tech`}
+        title={`${seoTitle} | Fallcon Tech`}
         description={description}
         type="article"
         jsonLd={[

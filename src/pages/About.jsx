@@ -26,7 +26,7 @@ export default function About() {
         url: siteUrl,
         logo: `${siteUrl}/logo.png`,
         email: "info@fallcontech.com",
-        telephone: "+221774837576",
+        telephone: "+221706401616",
         address: { "@type": "PostalAddress", addressLocality: "Dakar", addressCountry: "SN" },
         areaServed: { "@type": "Country", name: "Sénégal" },
         founder: {

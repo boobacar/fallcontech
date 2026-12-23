@@ -136,7 +136,7 @@ function ServiceFrenchPage({ page }) {
         "@type": "LocalBusiness",
         name: "Fallcon Tech",
         url: site,
-        telephone: "+221774837576",
+        telephone: "+221706401616",
         address: { "@type": "PostalAddress", addressLocality: "Dakar", addressCountry: "SN" },
       },
       areaServed: [{ "@type": "Country", name: "Sénégal" }, { "@type": "City", name: "Dakar" }],

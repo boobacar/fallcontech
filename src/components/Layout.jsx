@@ -124,7 +124,7 @@ export default function Layout({ children }) {
             <h2>Contact</h2>
             <ul>
               <li><a href="mailto:info@fallcontech.com">info@fallcontech.com</a></li>
-              <li><a href="tel:+221774837576">+221 77 483 75 76</a></li>
+              <li><a href="tel:+221706401616">+221 70 640 16 16</a></li>
               <li><Link to="/contact">Présenter un besoin</Link></li>
               {/* Boutique masquée jusqu'à nouvel ordre. */}
               <li><Link to="/huawei-network-equipment">Huawei network equipment (EN)</Link></li>

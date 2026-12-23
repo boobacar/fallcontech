@@ -192,7 +192,7 @@ export default async function handler(req, res) {
             <p>Nous avons bien reçu votre demande de devis (référence <b>${ref}</b>) :</p>
             <ul>${items.map((it) => `<li>${escapeHtml(it.name)} × ${it.qty}</li>`).join('')}</ul>
             <p>Nous revenons vers vous sous 24 heures ouvrées avec les prix, les licences, le délai et les modalités d'installation.</p>
-            <p>Fallcon Tech — Dakar<br/>info@fallcontech.com · +221 77 483 75 76</p>`,
+            <p>Fallcon Tech — Dakar<br/>info@fallcontech.com · +221 70 640 16 16</p>`,
         });
       } catch (e) {
         console.error('[devis] accusé de réception non envoyé', String(e).slice(0, 200));

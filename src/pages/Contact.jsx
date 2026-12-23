@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ArrowRight, Mail, MapPin, Phone, Send } from "lucide-react";
+import { ArrowRight, Mail, MapPin, MessageCircle, Phone, Send } from "lucide-react";
 import SEO from "@/components/SEO";
 import { useToast } from "@/components/ui/use-toast";
 import { track } from "@/lib/track";
@@ -74,7 +74,8 @@ export default function Contact() {
 
             <div className="contact-details">
               <a href="mailto:info@fallcontech.com"><Mail size={19} /><span><small>E-mail</small>info@fallcontech.com</span></a>
-              <a href="tel:+221774837576"><Phone size={19} /><span><small>Téléphone</small>+221 77 483 75 76</span></a>
+              <a href="tel:+221706401616"><Phone size={19} /><span><small>Téléphone</small>+221 70 640 16 16</span></a>
+              <a href="https://wa.me/221774837576" target="_blank" rel="noopener noreferrer"><MessageCircle size={19} /><span><small>WhatsApp</small>+221 77 483 75 76</span></a>
               <div><MapPin size={19} /><span><small>Implantation</small>Dakar, Sénégal</span></div>
             </div>
 
